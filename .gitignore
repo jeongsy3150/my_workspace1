@@ -1,0 +1,28 @@
+# 벡터 데이터베이스
+[Cc]hroma*/
+my_chroma*/
+
+# 로컬 데이터베이스
+*.db
+*.sqlite
+*.sqlite3
+
+# uv 캐시
+.uv-cache/
+
+# 임시 음성 파일
+temp_audio.mp3
+
+.env
+/gitignore1/sample/algopa/
+__pycache__/
+*.py[cod]
+
+# Notebooks containing credentials; keep local until sanitized.
+/gitignore1/lecture/13_gemini_api.ipynb
+/gitignore1/lecture/day5.ipynb
+/gitignore1/self_lecture_work/day5.ipynb
+/gitignore1/self_lecture_work/day9.ipynb
+/gitignore1/self_lecture_work/day10.ipynb
+/gitignore1/self_lecture_work/day11.ipynb
+/gitignore1/self_lecture_work/day12.ipynb
